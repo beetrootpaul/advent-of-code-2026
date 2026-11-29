@@ -1,0 +1,5 @@
+# Ignore copyrighted puzzle files anywhere in the repo
+puzzle*
+
+# Odin build output
+/build/
