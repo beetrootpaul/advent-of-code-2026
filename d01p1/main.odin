@@ -15,6 +15,8 @@ IdCount :: struct {
 //
 // https://adventofcode.com/2026/day/1
 //
+// Part 1.
+//
 main :: proc() {
 	track: mem.Tracking_Allocator
 	mem.tracking_allocator_init(&track, context.allocator)
