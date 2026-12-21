@@ -2,6 +2,7 @@ package common
 
 import "core:strings"
 
+
 read_stdin_text_lines :: proc() -> []string {
 	data := read_stdin()
 	defer delete(data)
